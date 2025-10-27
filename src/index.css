@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom */
+html,body,#root {
+  height: 100%;
+}
+body {
+  @apply bg-bg-900 text-slate-200 font-display;
+}
+
+/* glass card */
+.glass {
+  background: rgba(255,255,255,0.03);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.04);
+}
